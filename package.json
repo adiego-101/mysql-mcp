@@ -1,5 +1,5 @@
 {
-  "name": "@adiego-101/mysql-mcp",
+  "name": "mysql-mcp-core",
   "version": "1.0.0",
   "description": "Professional MySQL MCP server with integrated security guardrails, schema introspection, and performance auditing.",
   "main": "dist/index.js",

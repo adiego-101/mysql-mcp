@@ -37,7 +37,7 @@ Add the following to your `claude_desktop_config.json`:
   "mcpServers": {
     "mysql-mcp": {
       "command": "npx",
-      "args": ["-y", "@adiego-101/mysql-mcp"],
+      "args": ["-y", "mysql-mcp-core"],
       "env": {
         "MYSQL_HOST": "localhost",
         "MYSQL_USER": "your_user",
