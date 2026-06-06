@@ -1,0 +1,32 @@
+# Smithery Configuration
+# See https://smithery.ai/docs/config for more details
+
+name: mysql-mcp
+version: 1.0.0
+description: Professional MySQL MCP server with integrated security guardrails and performance auditing.
+author: adiego-101
+repository: https://github.com/adiego-101/mysql-mcp
+license: MIT
+
+# Configuration for the server
+config:
+  MYSQL_HOST:
+    type: string
+    description: MySQL host (Use host.docker.internal if MySQL is in Docker)
+    default: localhost
+  MYSQL_USER:
+    type: string
+    description: MySQL user
+    required: true
+  MYSQL_PASSWORD:
+    type: string
+    description: MySQL password
+    secret: true
+  MYSQL_DATABASE:
+    type: string
+    description: MySQL database name
+    required: true
+
+# Runtime environment
+runtime: node
+startCommand: npx -y @adiego-101/mysql-mcp

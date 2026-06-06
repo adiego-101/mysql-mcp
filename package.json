@@ -1,0 +1,40 @@
+{
+  "name": "@adiego-101/mysql-mcp",
+  "version": "1.0.0",
+  "description": "Professional MySQL MCP server with integrated security guardrails, schema introspection, and performance auditing.",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "mysql-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mysql",
+    "model-context-protocol",
+    "database",
+    "sql",
+    "ai",
+    "claude",
+    "cursor"
+  ],
+  "author": "adiego-101",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2",
+    "mysql2": "^3.22.4",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
